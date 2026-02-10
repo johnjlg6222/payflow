@@ -36,6 +36,15 @@ yarn-error.log*
 # vercel
 .vercel
 
+# playwright mcp
+.playwright-mcp/
+
+# screenshots
+*.png
+
+# windows
+nul
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
